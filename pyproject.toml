@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rug-pull-watch"
+version = "0.1.0"
+description = "Fingerprint skills and MCP configs at install time; alert when they change / 装时存指纹，变脸就报警"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["ai-security", "agent-skills", "mcp", "rug-pull", "fingerprint"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+]
+
+[project.scripts]
+rug-pull-watch = "rug_pull_watch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
