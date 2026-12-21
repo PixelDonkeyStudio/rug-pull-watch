@@ -6,6 +6,8 @@ English | [简体中文](README.zh-CN.md)
 MCP configs when you install them; get alerted when they change behind
 your back.**
 
+![rug-pull-watch — terminal](assets/demo.svg)
+
 Skills and MCP servers update quietly. A clean tool can ship a malicious
 update later — same name, same listing, new behavior. One-time scanning
 can't catch that. A fingerprint taken at install time can.
